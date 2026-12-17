@@ -1,0 +1,9 @@
+{
+  "appId": "com.backrooms3d.game",
+  "appName": "Backrooms 3D",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
